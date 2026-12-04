@@ -1,4 +1,5 @@
 # Compiled binaries & libraries
+obj/
 *.o
 *.a
 *.so
@@ -6,6 +7,7 @@
 *.exe
 *.out
 a.out
+push_swap
 
 # Python artifacts & virtualenvs
 __pycache__/

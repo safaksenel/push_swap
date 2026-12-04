@@ -15,6 +15,45 @@ The goal is to produce the smallest sequence of operations that sorts Stack A in
 
 ---
 
+## Project Structure
+
+```text
+push_swap/
+├── Makefile
+├── include/
+│   └── push_swap.h
+└── src/
+    ├── main.c
+    ├── parsing/
+    │   ├── parse_args.c
+    │   └── parse_utils.c
+    ├── stack/
+    │   ├── stack_init.c
+    │   ├── stack_utils.c
+    │   └── stack_clear.c
+    ├── operations/
+    │   ├── push.c
+    │   ├── swap.c
+    │   ├── rotate.c
+    │   └── reverse_rotate.c
+    ├── sorting/
+    │   ├── disorder.c
+    │   ├── sort_small.c
+    │   ├── selection_sort.c
+    │   ├── chunk_sort.c
+    │   └── radix_sort.c
+    └── utils/
+        ├── ft_atol.c
+        ├── ft_fd_utils.c
+        ├── ft_isdigit.c
+        ├── ft_split.c
+        ├── ft_strdup.c
+        ├── ft_strlen.c
+        └── ft_substr.c
+```
+
+---
+
 ## Instructions
 
 ### Compilation
